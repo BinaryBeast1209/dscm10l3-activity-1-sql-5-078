@@ -1,0 +1,8 @@
+CREATE TABLE PRODUCTS (id INT, name VARCHAR(255), price DECIMAL(10,2));
+INSERT INTO PRODUCTS (id, name, price) VALUES (1, 'Product 1', 10.99);
+INSERT INTO PRODUCTS (id, name, price) VALUES (2, 'Product 2', 9.99);
+INSERT INTO PRODUCTS (id, name, price) VALUES (3, 'Product 3', 12.99);
+
+SELECT COUNT(*) FROM PRODUCTS;
+SELECT AVG(price) FROM PRODUCTS;
+SELECT SUM(price) FROM PRODUCTS;
